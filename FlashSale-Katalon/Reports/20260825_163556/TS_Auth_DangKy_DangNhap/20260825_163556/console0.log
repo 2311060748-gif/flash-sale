@@ -1,0 +1,234 @@
+2026-08-25 16:36:00.689 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\ADMIN\.katalon\packages\KS-11.4.0\configuration\org.eclipse.osgi\159\0\.cp\resources\logback\logback-execution.xml
+2026-08-25 16:36:00.693 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\xampp\htdocs\flash-sale\FlashSale-Katalon\Include\config\log.properties
+2026-08-25 16:36:01.526 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/TS_Auth_DangKy_DangNhap
+2026-08-25 16:36:01.603 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Anh Quân Trần
+2026-08-25 16:36:01.605 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = FlashSale-Auth-Tests
+2026-08-25 16:36:01.606 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = Anh Quân - DESKTOP-9OPO8VR
+2026-08-25 16:36:01.607 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2026-08-25 16:36:01.608 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 172.20.10.8
+2026-08-25 16:36:01.609 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 11.4.0
+2026-08-25 16:36:01.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-08-25 16:36:01.787 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Auth/TC01_DangKy_HopLe
+2026-08-25 16:36:02.157 DEBUG testcase.TC01_DangKy_HopLe               - 1: openBrowser("")
+2026-08-25 16:36:02.518 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-08-25 16:36:02.581 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-08-25 16:36:05.770 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b9fda5cf4839227df85ba3ba09e9b332
+2026-08-25 16:36:05.771 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 151.0.7922.172
+2026-08-25 16:36:05.771 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-08-25 16:36:05.772 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-08-25 16:36:05.778 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-08-25 16:36:05.824 DEBUG testcase.TC01_DangKy_HopLe               - 2: navigateToUrl(REGISTER_URL)
+2026-08-25 16:36:36.351 DEBUG testcase.TC01_DangKy_HopLe               - 3: waitForPageLoad(TIMEOUT)
+2026-08-25 16:36:36.511 DEBUG testcase.TC01_DangKy_HopLe               - 4: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:36:36.832 DEBUG testcase.TC01_DangKy_HopLe               - 5: uniqueEmail = "katalon_" + System.currentTimeMillis() + "@test.com"
+2026-08-25 16:36:36.842 DEBUG testcase.TC01_DangKy_HopLe               - 6: setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME)
+2026-08-25 16:36:37.637 DEBUG testcase.TC01_DangKy_HopLe               - 7: setText(findTestObject("Object Repository/Page_Register/input_Email"), uniqueEmail)
+2026-08-25 16:36:38.350 DEBUG testcase.TC01_DangKy_HopLe               - 8: setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD)
+2026-08-25 16:36:39.015 DEBUG testcase.TC01_DangKy_HopLe               - 9: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD)
+2026-08-25 16:36:39.686 DEBUG testcase.TC01_DangKy_HopLe               - 10: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:36:48.682 DEBUG testcase.TC01_DangKy_HopLe               - 11: waitForPageLoad(TIMEOUT)
+2026-08-25 16:36:48.695 DEBUG testcase.TC01_DangKy_HopLe               - 12: verifyTextPresent("Đăng ký tài khoản thành công", false)
+2026-08-25 16:36:48.990 DEBUG testcase.TC01_DangKy_HopLe               - 13: verifyTextPresent("Tạo Flash Sale Mới", false)
+2026-08-25 16:36:49.259 DEBUG testcase.TC01_DangKy_HopLe               - 14: verifyTextPresent("Xin chào", false)
+2026-08-25 16:36:49.535 DEBUG testcase.TC01_DangKy_HopLe               - 15: verifyTextPresent("Đăng xuất", false)
+2026-08-25 16:36:49.809 DEBUG testcase.TC01_DangKy_HopLe               - 16: click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat"))
+2026-08-25 16:36:50.164 DEBUG testcase.TC01_DangKy_HopLe               - 17: waitForPageLoad(TIMEOUT)
+2026-08-25 16:36:51.653 DEBUG testcase.TC01_DangKy_HopLe               - 18: closeBrowser()
+2026-08-25 16:36:51.919 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Auth/TC01_DangKy_HopLe
+2026-08-25 16:36:51.926 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-08-25 16:36:51.926 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Auth/TC02_DangKy_Validation
+2026-08-25 16:36:52.072 DEBUG testcase.TC01_DangKy_HopLe               - 1: openBrowser("")
+2026-08-25 16:36:52.075 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-08-25 16:36:52.081 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-08-25 16:36:53.017 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 09156276017e2a54aa55efe5bddbcf3b
+2026-08-25 16:36:53.018 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 151.0.7922.172
+2026-08-25 16:36:53.018 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-08-25 16:36:53.019 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-08-25 16:36:53.019 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-08-25 16:36:53.037 DEBUG testcase.TC01_DangKy_HopLe               - 2: comment(">>> CASE A: Đăng ký email đã tồn tại")
+2026-08-25 16:36:53.080 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE A: Đăng ký email đã tồn tại
+2026-08-25 16:36:53.083 DEBUG testcase.TC01_DangKy_HopLe               - 3: duplicateEmail = "duplicate_" + System.currentTimeMillis() + "@test.com"
+2026-08-25 16:36:53.087 DEBUG testcase.TC01_DangKy_HopLe               - 4: navigateToUrl(REGISTER_URL)
+2026-08-25 16:36:54.720 DEBUG testcase.TC01_DangKy_HopLe               - 5: waitForPageLoad(TIMEOUT)
+2026-08-25 16:36:54.758 DEBUG testcase.TC01_DangKy_HopLe               - 6: setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 1")
+2026-08-25 16:36:55.597 DEBUG testcase.TC01_DangKy_HopLe               - 7: setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail)
+2026-08-25 16:36:56.323 DEBUG testcase.TC01_DangKy_HopLe               - 8: setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD)
+2026-08-25 16:36:56.965 DEBUG testcase.TC01_DangKy_HopLe               - 9: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD)
+2026-08-25 16:36:57.615 DEBUG testcase.TC01_DangKy_HopLe               - 10: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:36:59.664 DEBUG testcase.TC01_DangKy_HopLe               - 11: waitForPageLoad(TIMEOUT)
+2026-08-25 16:36:59.676 DEBUG testcase.TC01_DangKy_HopLe               - 12: click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat"))
+2026-08-25 16:37:01.331 DEBUG testcase.TC01_DangKy_HopLe               - 13: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:01.341 DEBUG testcase.TC01_DangKy_HopLe               - 14: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:02.163 DEBUG testcase.TC01_DangKy_HopLe               - 15: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:02.173 DEBUG testcase.TC01_DangKy_HopLe               - 16: setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 2")
+2026-08-25 16:37:03.066 DEBUG testcase.TC01_DangKy_HopLe               - 17: setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail)
+2026-08-25 16:37:03.738 DEBUG testcase.TC01_DangKy_HopLe               - 18: setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD)
+2026-08-25 16:37:04.385 DEBUG testcase.TC01_DangKy_HopLe               - 19: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD)
+2026-08-25 16:37:05.035 DEBUG testcase.TC01_DangKy_HopLe               - 20: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:05.349 DEBUG testcase.TC01_DangKy_HopLe               - 21: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:05.358 DEBUG testcase.TC01_DangKy_HopLe               - 22: verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT)
+2026-08-25 16:37:07.151 DEBUG testcase.TC01_DangKy_HopLe               - 23: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:37:07.425 DEBUG testcase.TC01_DangKy_HopLe               - 24: comment(">>> CASE B: Mật khẩu xác nhận không khớp")
+2026-08-25 16:37:07.428 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE B: Mật khẩu xác nhận không khớp
+2026-08-25 16:37:07.429 DEBUG testcase.TC01_DangKy_HopLe               - 25: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:08.171 DEBUG testcase.TC01_DangKy_HopLe               - 26: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:08.185 DEBUG testcase.TC01_DangKy_HopLe               - 27: emailB = "caseB_" + System.currentTimeMillis() + "@test.com"
+2026-08-25 16:37:08.187 DEBUG testcase.TC01_DangKy_HopLe               - 28: setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case B")
+2026-08-25 16:37:09.038 DEBUG testcase.TC01_DangKy_HopLe               - 29: setText(findTestObject("Object Repository/Page_Register/input_Email"), emailB)
+2026-08-25 16:37:09.746 DEBUG testcase.TC01_DangKy_HopLe               - 30: setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123")
+2026-08-25 16:37:10.369 DEBUG testcase.TC01_DangKy_HopLe               - 31: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "wrongconfirm456")
+2026-08-25 16:37:11.007 DEBUG testcase.TC01_DangKy_HopLe               - 32: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:12.295 DEBUG testcase.TC01_DangKy_HopLe               - 33: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:12.306 DEBUG testcase.TC01_DangKy_HopLe               - 34: verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT)
+2026-08-25 16:37:12.762 DEBUG testcase.TC01_DangKy_HopLe               - 35: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:37:13.021 DEBUG testcase.TC01_DangKy_HopLe               - 36: comment(">>> CASE C: Mật khẩu quá ngắn")
+2026-08-25 16:37:13.022 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE C: Mật khẩu quá ngắn
+2026-08-25 16:37:13.023 DEBUG testcase.TC01_DangKy_HopLe               - 37: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:13.518 DEBUG testcase.TC01_DangKy_HopLe               - 38: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:13.529 DEBUG testcase.TC01_DangKy_HopLe               - 39: emailC = "caseC_" + System.currentTimeMillis() + "@test.com"
+2026-08-25 16:37:13.532 DEBUG testcase.TC01_DangKy_HopLe               - 40: setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case C")
+2026-08-25 16:37:14.429 DEBUG testcase.TC01_DangKy_HopLe               - 41: setText(findTestObject("Object Repository/Page_Register/input_Email"), emailC)
+2026-08-25 16:37:15.082 DEBUG testcase.TC01_DangKy_HopLe               - 42: setText(findTestObject("Object Repository/Page_Register/input_Password"), "123")
+2026-08-25 16:37:15.719 DEBUG testcase.TC01_DangKy_HopLe               - 43: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "123")
+2026-08-25 16:37:16.320 DEBUG testcase.TC01_DangKy_HopLe               - 44: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:16.635 DEBUG testcase.TC01_DangKy_HopLe               - 45: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:37:16.890 DEBUG testcase.TC01_DangKy_HopLe               - 46: comment(">>> CASE D: Email không đúng format")
+2026-08-25 16:37:16.894 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE D: Email không đúng format
+2026-08-25 16:37:16.902 DEBUG testcase.TC01_DangKy_HopLe               - 47: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:17.736 DEBUG testcase.TC01_DangKy_HopLe               - 48: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:17.749 DEBUG testcase.TC01_DangKy_HopLe               - 49: setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case D")
+2026-08-25 16:37:18.615 DEBUG testcase.TC01_DangKy_HopLe               - 50: setText(findTestObject("Object Repository/Page_Register/input_Email"), "khong-phai-email")
+2026-08-25 16:37:19.254 DEBUG testcase.TC01_DangKy_HopLe               - 51: setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123")
+2026-08-25 16:37:19.903 DEBUG testcase.TC01_DangKy_HopLe               - 52: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "password123")
+2026-08-25 16:37:20.516 DEBUG testcase.TC01_DangKy_HopLe               - 53: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:20.819 DEBUG testcase.TC01_DangKy_HopLe               - 54: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:37:21.069 DEBUG testcase.TC01_DangKy_HopLe               - 55: comment(">>> CASE E: Bỏ trống toàn bộ")
+2026-08-25 16:37:21.070 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE E: Bỏ trống toàn bộ
+2026-08-25 16:37:21.072 DEBUG testcase.TC01_DangKy_HopLe               - 56: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:21.548 DEBUG testcase.TC01_DangKy_HopLe               - 57: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:21.563 DEBUG testcase.TC01_DangKy_HopLe               - 58: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:22.107 DEBUG testcase.TC01_DangKy_HopLe               - 59: verifyTextPresent("Tạo tài khoản", false)
+2026-08-25 16:37:22.350 DEBUG testcase.TC01_DangKy_HopLe               - 60: closeBrowser()
+2026-08-25 16:37:22.534 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Auth/TC02_DangKy_Validation
+2026-08-25 16:37:22.536 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-08-25 16:37:22.536 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Auth/TC03_DangNhap_HopLe
+2026-08-25 16:37:22.651 DEBUG testcase.TC01_DangKy_HopLe               - 1: openBrowser("")
+2026-08-25 16:37:22.653 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-08-25 16:37:22.654 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-08-25 16:37:23.600 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 125bc2b0dd7591e923280536828a789e
+2026-08-25 16:37:23.601 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 151.0.7922.172
+2026-08-25 16:37:23.602 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-08-25 16:37:23.602 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-08-25 16:37:23.603 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-08-25 16:37:23.628 DEBUG testcase.TC01_DangKy_HopLe               - 2: navigateToUrl(REGISTER_URL)
+2026-08-25 16:37:24.959 DEBUG testcase.TC01_DangKy_HopLe               - 3: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:24.984 DEBUG testcase.TC01_DangKy_HopLe               - 4: setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME)
+2026-08-25 16:37:25.850 DEBUG testcase.TC01_DangKy_HopLe               - 5: setText(findTestObject("Object Repository/Page_Register/input_Email"), TEST_EMAIL)
+2026-08-25 16:37:26.493 DEBUG testcase.TC01_DangKy_HopLe               - 6: setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD)
+2026-08-25 16:37:27.152 DEBUG testcase.TC01_DangKy_HopLe               - 7: setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD)
+2026-08-25 16:37:27.749 DEBUG testcase.TC01_DangKy_HopLe               - 8: click(findTestObject("Object Repository/Page_Register/btn_DangKy"))
+2026-08-25 16:37:29.765 DEBUG testcase.TC01_DangKy_HopLe               - 9: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:29.774 DEBUG testcase.TC01_DangKy_HopLe               - 10: try
+2026-08-25 16:37:29.776 DEBUG testcase.TC01_DangKy_HopLe               - 1: click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat"))
+2026-08-25 16:37:30.137 DEBUG testcase.TC01_DangKy_HopLe               - 2: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:31.544 DEBUG testcase.TC01_DangKy_HopLe               - 13: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:32.370 DEBUG testcase.TC01_DangKy_HopLe               - 14: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:32.380 DEBUG testcase.TC01_DangKy_HopLe               - 15: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:32.858 DEBUG testcase.TC01_DangKy_HopLe               - 16: setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL)
+2026-08-25 16:37:33.472 DEBUG testcase.TC01_DangKy_HopLe               - 17: setText(findTestObject("Object Repository/Page_Login/input_Password"), TEST_PASSWORD)
+2026-08-25 16:37:34.104 DEBUG testcase.TC01_DangKy_HopLe               - 18: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:36.098 DEBUG testcase.TC01_DangKy_HopLe               - 19: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:36.125 DEBUG testcase.TC01_DangKy_HopLe               - 20: verifyTextPresent("Tạo Flash Sale Mới", false)
+2026-08-25 16:37:36.620 DEBUG testcase.TC01_DangKy_HopLe               - 21: verifyTextPresent("Xin chào", false)
+2026-08-25 16:37:36.899 DEBUG testcase.TC01_DangKy_HopLe               - 22: verifyTextPresent("Đăng xuất", false)
+2026-08-25 16:37:37.174 DEBUG testcase.TC01_DangKy_HopLe               - 23: click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat"))
+2026-08-25 16:37:37.518 DEBUG testcase.TC01_DangKy_HopLe               - 24: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:37.529 DEBUG testcase.TC01_DangKy_HopLe               - 25: closeBrowser()
+2026-08-25 16:37:37.732 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Auth/TC03_DangNhap_HopLe
+2026-08-25 16:37:37.735 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-08-25 16:37:37.735 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Auth/TC04_DangNhap_Validation
+2026-08-25 16:37:37.806 DEBUG testcase.TC01_DangKy_HopLe               - 1: openBrowser("")
+2026-08-25 16:37:37.810 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-08-25 16:37:37.813 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-08-25 16:37:38.695 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = dbd43b6bd39be8ec79be17f53db3b10c
+2026-08-25 16:37:38.696 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 151.0.7922.172
+2026-08-25 16:37:38.697 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-08-25 16:37:38.697 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-08-25 16:37:38.698 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-08-25 16:37:38.714 DEBUG testcase.TC01_DangKy_HopLe               - 2: comment(">>> CASE A: Mật khẩu sai")
+2026-08-25 16:37:38.717 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE A: Mật khẩu sai
+2026-08-25 16:37:38.719 DEBUG testcase.TC01_DangKy_HopLe               - 3: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:39.914 DEBUG testcase.TC01_DangKy_HopLe               - 4: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:39.941 DEBUG testcase.TC01_DangKy_HopLe               - 5: setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL)
+2026-08-25 16:37:40.822 DEBUG testcase.TC01_DangKy_HopLe               - 6: setText(findTestObject("Object Repository/Page_Login/input_Password"), "wrong_password_999")
+2026-08-25 16:37:41.455 DEBUG testcase.TC01_DangKy_HopLe               - 7: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:42.978 DEBUG testcase.TC01_DangKy_HopLe               - 8: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:42.985 DEBUG testcase.TC01_DangKy_HopLe               - 9: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:43.452 DEBUG testcase.TC01_DangKy_HopLe               - 10: verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT)
+2026-08-25 16:37:43.704 DEBUG testcase.TC01_DangKy_HopLe               - 11: verifyTextPresent("Email hoặc mật khẩu không chính xác", false)
+2026-08-25 16:37:43.951 DEBUG testcase.TC01_DangKy_HopLe               - 12: comment(">>> CASE B: Email không tồn tại")
+2026-08-25 16:37:43.953 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE B: Email không tồn tại
+2026-08-25 16:37:43.953 DEBUG testcase.TC01_DangKy_HopLe               - 13: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:44.293 DEBUG testcase.TC01_DangKy_HopLe               - 14: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:44.303 DEBUG testcase.TC01_DangKy_HopLe               - 15: setText(findTestObject("Object Repository/Page_Login/input_Email"), "khongtontai@nowhere.com")
+2026-08-25 16:37:45.214 DEBUG testcase.TC01_DangKy_HopLe               - 16: setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123")
+2026-08-25 16:37:45.871 DEBUG testcase.TC01_DangKy_HopLe               - 17: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:47.740 DEBUG testcase.TC01_DangKy_HopLe               - 18: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:47.752 DEBUG testcase.TC01_DangKy_HopLe               - 19: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:48.211 DEBUG testcase.TC01_DangKy_HopLe               - 20: verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT)
+2026-08-25 16:37:48.452 DEBUG testcase.TC01_DangKy_HopLe               - 21: verifyTextPresent("Email hoặc mật khẩu không chính xác", false)
+2026-08-25 16:37:48.700 DEBUG testcase.TC01_DangKy_HopLe               - 22: comment(">>> CASE C: Bỏ trống email")
+2026-08-25 16:37:48.701 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE C: Bỏ trống email
+2026-08-25 16:37:48.703 DEBUG testcase.TC01_DangKy_HopLe               - 23: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:49.494 DEBUG testcase.TC01_DangKy_HopLe               - 24: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:49.502 DEBUG testcase.TC01_DangKy_HopLe               - 25: clearText(findTestObject("Object Repository/Page_Login/input_Email"))
+2026-08-25 16:37:49.993 DEBUG testcase.TC01_DangKy_HopLe               - 26: setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123")
+2026-08-25 16:37:50.597 DEBUG testcase.TC01_DangKy_HopLe               - 27: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:50.976 DEBUG testcase.TC01_DangKy_HopLe               - 28: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:51.239 DEBUG testcase.TC01_DangKy_HopLe               - 29: comment(">>> CASE D: Bỏ trống mật khẩu")
+2026-08-25 16:37:51.244 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE D: Bỏ trống mật khẩu
+2026-08-25 16:37:51.246 DEBUG testcase.TC01_DangKy_HopLe               - 30: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:51.667 DEBUG testcase.TC01_DangKy_HopLe               - 31: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:51.678 DEBUG testcase.TC01_DangKy_HopLe               - 32: setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL)
+2026-08-25 16:37:52.558 DEBUG testcase.TC01_DangKy_HopLe               - 33: clearText(findTestObject("Object Repository/Page_Login/input_Password"))
+2026-08-25 16:37:52.821 DEBUG testcase.TC01_DangKy_HopLe               - 34: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:53.165 DEBUG testcase.TC01_DangKy_HopLe               - 35: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:53.413 DEBUG testcase.TC01_DangKy_HopLe               - 36: comment(">>> CASE E: Email sai format")
+2026-08-25 16:37:53.414 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - >>> CASE E: Email sai format
+2026-08-25 16:37:53.415 DEBUG testcase.TC01_DangKy_HopLe               - 37: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:54.118 DEBUG testcase.TC01_DangKy_HopLe               - 38: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:54.127 DEBUG testcase.TC01_DangKy_HopLe               - 39: setText(findTestObject("Object Repository/Page_Login/input_Email"), "khong-phai-email")
+2026-08-25 16:37:54.934 DEBUG testcase.TC01_DangKy_HopLe               - 40: setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123")
+2026-08-25 16:37:55.529 DEBUG testcase.TC01_DangKy_HopLe               - 41: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:37:55.855 DEBUG testcase.TC01_DangKy_HopLe               - 42: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:37:56.105 DEBUG testcase.TC01_DangKy_HopLe               - 43: closeBrowser()
+2026-08-25 16:37:56.365 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Auth/TC04_DangNhap_Validation
+2026-08-25 16:37:56.371 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2026-08-25 16:37:56.371 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Auth/TC05_DangXuat
+2026-08-25 16:37:56.451 DEBUG testcase.TC01_DangKy_HopLe               - 1: openBrowser("")
+2026-08-25 16:37:56.452 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2026-08-25 16:37:56.453 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+2026-08-25 16:37:57.426 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 75216fd62c69812120b080c6ee9d181a
+2026-08-25 16:37:57.428 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 151.0.7922.172
+2026-08-25 16:37:57.429 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2026-08-25 16:37:57.429 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.46.0
+2026-08-25 16:37:57.430 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2026-08-25 16:37:57.452 DEBUG testcase.TC01_DangKy_HopLe               - 2: navigateToUrl(LOGIN_URL)
+2026-08-25 16:37:59.018 DEBUG testcase.TC01_DangKy_HopLe               - 3: waitForPageLoad(TIMEOUT)
+2026-08-25 16:37:59.044 DEBUG testcase.TC01_DangKy_HopLe               - 4: setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL)
+2026-08-25 16:37:59.916 DEBUG testcase.TC01_DangKy_HopLe               - 5: setText(findTestObject("Object Repository/Page_Login/input_Password"), TEST_PASSWORD)
+2026-08-25 16:38:00.531 DEBUG testcase.TC01_DangKy_HopLe               - 6: click(findTestObject("Object Repository/Page_Login/btn_DangNhap"))
+2026-08-25 16:38:02.633 DEBUG testcase.TC01_DangKy_HopLe               - 7: waitForPageLoad(TIMEOUT)
+2026-08-25 16:38:02.643 DEBUG testcase.TC01_DangKy_HopLe               - 8: verifyTextPresent("Đăng xuất", false)
+2026-08-25 16:38:03.029 DEBUG testcase.TC01_DangKy_HopLe               - 9: click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat"))
+2026-08-25 16:38:03.384 DEBUG testcase.TC01_DangKy_HopLe               - 10: waitForPageLoad(TIMEOUT)
+2026-08-25 16:38:04.655 DEBUG testcase.TC01_DangKy_HopLe               - 11: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:38:05.134 DEBUG testcase.TC01_DangKy_HopLe               - 12: verifyTextPresent("Bạn đã đăng xuất", false)
+2026-08-25 16:38:05.401 DEBUG testcase.TC01_DangKy_HopLe               - 13: navigateToUrl(FLASH_SALE_URL)
+2026-08-25 16:38:06.018 DEBUG testcase.TC01_DangKy_HopLe               - 14: waitForPageLoad(TIMEOUT)
+2026-08-25 16:38:06.028 DEBUG testcase.TC01_DangKy_HopLe               - 15: verifyTextPresent("Đăng nhập", false)
+2026-08-25 16:38:06.511 DEBUG testcase.TC01_DangKy_HopLe               - 16: closeBrowser()
+2026-08-25 16:38:06.753 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Auth/TC05_DangXuat
+2026-08-25 16:38:06.815 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2026-08-25 16:38:06.815 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/TS_Auth_DangKy_DangNhap
+2026-08-25 16:38:06.815 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

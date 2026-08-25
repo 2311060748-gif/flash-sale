@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Kiểm tra validation đăng ký: email trùng, mật khẩu không khớp, mật khẩu ngắn, email sai format, bỏ trống.</description>
+   <name>TC02_DangKy_Validation</name>
+   <tag>auth,register,validation,medium</tag>
+   <comment>Priority: Medium | Type: Validation Test</comment>
+   <testCaseGuid>tc-auth-02-register-validation</testCaseGuid>
+</TestCaseEntity>

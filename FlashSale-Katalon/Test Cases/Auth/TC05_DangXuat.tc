@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng xuất sau khi đăng nhập. Verify redirect về trang Login, hiển thị thông báo "Bạn đã đăng xuất" và session bị hủy.</description>
+   <name>TC05_DangXuat</name>
+   <tag>auth,logout,functional,high</tag>
+   <comment>Priority: High | Type: Functional Test</comment>
+   <testCaseGuid>tc-auth-05-logout</testCaseGuid>
+</TestCaseEntity>

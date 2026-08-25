@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng ký tài khoản mới với đầy đủ thông tin hợp lệ. Verify redirect về Flash Sale và hiển thị Đăng xuất.</description>
+   <name>TC01_DangKy_HopLe</name>
+   <tag>auth,register,functional,high</tag>
+   <comment>Priority: High | Type: Functional Test</comment>
+   <testCaseGuid>tc-auth-01-register-valid</testCaseGuid>
+</TestCaseEntity>

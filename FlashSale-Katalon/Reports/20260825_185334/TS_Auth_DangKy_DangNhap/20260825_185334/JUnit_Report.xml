@@ -1,0 +1,1238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Auth_DangKy_DangNhap" time="139.616" tests="5" passed="3" failures="2" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_Auth_DangKy_DangNhap" tests="5" passed="3" failures="2" errors="0" incompleted="0" skipped="0" time="139.616" timestamp="2026-08-25T11:53:49.144Z" hostname="Anh Quân - DESKTOP-9OPO8VR" id="Test Suites/TS_Auth_DangKy_DangNhap" status="FAILED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_185334\\TS_Auth_DangKy_DangNhap\\20260825_185334"/>
+         <property name="logFiles" value="C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_185334\\TS_Auth_DangKy_DangNhap\\20260825_185334\\console0.log, C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_185334\\TS_Auth_DangKy_DangNhap\\20260825_185334\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Anh Quân - DESKTOP-9OPO8VR"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.4.0"/>
+         <property name="browser" value="Chrome 151.0.7922.174"/>
+         <property name="userFullName" value="Anh Quân Trần"/>
+         <property name="hostAddress" value="192.168.0.101"/>
+         <property name="sessionId" value="1296db2c0abcac98773f51449f5feec3"/>
+         <property name="projectName" value="FlashSale-Auth-Tests"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Auth/TC01_DangKy_HopLe" time="24.925" classname="Test Cases/Auth/TC01_DangKy_HopLe" status="PASSED" tag="auth,register,functional,high">
+         <system-out><![CDATA[25-08-2026T18:53:49 - [TEST_CASE][PASSED] - Test Cases/Auth/TC01_DangKy_HopLe: Test Cases/Auth/TC01_DangKy_HopLe
+
+25-08-2026T18:53:51 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T18:53:52 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T18:53:52 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T18:53:58 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T18:53:58 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:01 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:01 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:01 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:01 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:01 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:01 - [TEST_STEP][PASSED] - uniqueEmail = "katalon_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T18:54:01 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME): Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:03 - [MESSAGE][PASSED] - Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), uniqueEmail): Text 'katalon_1787658841786@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:04 - [MESSAGE][PASSED] - Text 'katalon_1787658841786@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:04 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:06 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:06 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:09 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:09 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:09 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:09 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng ký tài khoản thành công", false): Text 'Đăng ký tài khoản thành công' is present on page 
+
+25-08-2026T18:54:09 - [MESSAGE][PASSED] - Text 'Đăng ký tài khoản thành công' is present on page 
+
+25-08-2026T18:54:09 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo Flash Sale Mới", false): Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T18:54:10 - [MESSAGE][PASSED] - Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T18:54:10 - [TEST_STEP][PASSED] - verifyTextPresent("Xin chào", false): Text 'Xin chào' is present on page 
+
+25-08-2026T18:54:10 - [MESSAGE][PASSED] - Text 'Xin chào' is present on page 
+
+25-08-2026T18:54:10 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng xuất", false): Text 'Đăng xuất' is present on page 
+
+25-08-2026T18:54:11 - [MESSAGE][PASSED] - Text 'Đăng xuất' is present on page 
+
+25-08-2026T18:54:11 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:54:11 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:54:11 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:14 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:14 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T18:54:14 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC02_DangKy_Validation" time="44.719" classname="Test Cases/Auth/TC02_DangKy_Validation" status="FAILED" tag="auth,register,validation,medium">
+         <failure type="FAILED" message="Test Cases/Auth/TC02_DangKy_Validation FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Tạo tài khoản' is present &#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)&#xa;	at TC02_DangKy_Validation.run(TC02_DangKy_Validation:112)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)&#xa;	at S0825_0.run(S0825_0.groovy:40)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id&#xa;Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'&#xa;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'&#xa;Driver info: com.kms.katalon.selenium.driver.CChromeDriver&#xa;Command: [13597b10ecf202d42217eeaafbff256e, findElement {value=body, using=tag name}]&#xa;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52715}, goog:processID: 19908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52715/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:4380/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#xa;Session ID: 13597b10ecf202d42217eeaafbff256e&#xa;	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)&#xa;	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)&#xa;	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)&#xa;	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)&#xa;	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)&#xa;	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)&#xa;	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)&#xa;	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)&#xa;	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)&#xa;	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$S2QPSbEO.findElement(Unknown Source)&#xa;	at com.kms.katalon.core.webui.common.WebUiCommonHelper.isTextPresent(WebUiCommonHelper.java:107)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:75)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 18 more&#xa;"/>
+         <system-out><![CDATA[25-08-2026T18:54:14 - [TEST_CASE][FAILED] - Test Cases/Auth/TC02_DangKy_Validation: Test Cases/Auth/TC02_DangKy_Validation FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Tạo tài khoản' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at TC02_DangKy_Validation.run(TC02_DangKy_Validation:112)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [13597b10ecf202d42217eeaafbff256e, findElement {value=body, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52715}, goog:processID: 19908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52715/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:4380/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 13597b10ecf202d42217eeaafbff256e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$S2QPSbEO.findElement(Unknown Source)
+	at com.kms.katalon.core.webui.common.WebUiCommonHelper.isTextPresent(WebUiCommonHelper.java:107)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:75)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+
+
+25-08-2026T18:54:15 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T18:54:15 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T18:54:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T18:54:16 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T18:54:16 - [TEST_STEP][PASSED] - comment(">>> CASE A: Đăng ký email đã tồn tại"): >>> CASE A: Đăng ký email đã tồn tại
+
+25-08-2026T18:54:16 - [MESSAGE][INFO] - >>> CASE A: Đăng ký email đã tồn tại
+
+25-08-2026T18:54:16 - [TEST_STEP][PASSED] - duplicateEmail = "duplicate_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T18:54:16 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:18 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:18 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:18 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 1"): Text 'User Lần 1' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:19 - [MESSAGE][PASSED] - Text 'User Lần 1' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail): Text 'duplicate_1787658856799@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:21 - [MESSAGE][PASSED] - Text 'duplicate_1787658856799@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:21 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:22 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:22 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:23 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:26 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:26 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:26 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:26 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:54:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:54:29 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:29 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:30 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:30 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:30 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:30 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 2"): Text 'User Lần 2' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:31 - [MESSAGE][PASSED] - Text 'User Lần 2' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:31 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail): Text 'duplicate_1787658856799@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:32 - [MESSAGE][PASSED] - Text 'duplicate_1787658856799@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:32 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:33 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:33 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:34 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:34 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:36 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:36 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:36 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T18:54:37 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T18:54:37 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:37 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:37 - [TEST_STEP][PASSED] - comment(">>> CASE B: Mật khẩu xác nhận không khớp"): >>> CASE B: Mật khẩu xác nhận không khớp
+
+25-08-2026T18:54:37 - [MESSAGE][INFO] - >>> CASE B: Mật khẩu xác nhận không khớp
+
+25-08-2026T18:54:37 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:38 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:38 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:38 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:38 - [TEST_STEP][PASSED] - emailB = "caseB_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T18:54:38 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case B"): Text 'User Case B' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:40 - [MESSAGE][PASSED] - Text 'User Case B' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:40 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), emailB): Text 'caseB_1787658878906@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:41 - [MESSAGE][PASSED] - Text 'caseB_1787658878906@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:41 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:42 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:42 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "wrongconfirm456"): Text 'wrongconfirm456' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:43 - [MESSAGE][PASSED] - Text 'wrongconfirm456' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:45 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:45 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:45 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:45 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T18:54:45 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T18:54:45 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:45 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:45 - [TEST_STEP][PASSED] - comment(">>> CASE C: Mật khẩu quá ngắn"): >>> CASE C: Mật khẩu quá ngắn
+
+25-08-2026T18:54:45 - [MESSAGE][INFO] - >>> CASE C: Mật khẩu quá ngắn
+
+25-08-2026T18:54:45 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:46 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:46 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:46 - [TEST_STEP][PASSED] - emailC = "caseC_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T18:54:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case C"): Text 'User Case C' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:47 - [MESSAGE][PASSED] - Text 'User Case C' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), emailC): Text 'caseC_1787658886524@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:48 - [MESSAGE][PASSED] - Text 'caseC_1787658886524@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:48 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "123"): Text '123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:49 - [MESSAGE][PASSED] - Text '123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:49 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "123"): Text '123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:50 - [MESSAGE][PASSED] - Text '123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:51 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:51 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:51 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:51 - [TEST_STEP][PASSED] - comment(">>> CASE D: Email không đúng format"): >>> CASE D: Email không đúng format
+
+25-08-2026T18:54:51 - [MESSAGE][INFO] - >>> CASE D: Email không đúng format
+
+25-08-2026T18:54:51 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:52 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:52 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:52 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:52 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case D"): Text 'User Case D' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:53 - [MESSAGE][PASSED] - Text 'User Case D' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:54:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), "khong-phai-email"): Text 'khong-phai-email' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:54 - [MESSAGE][PASSED] - Text 'khong-phai-email' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:54:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:55 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:54:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:56 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:54:56 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:57 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:57 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:57 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T18:54:57 - [TEST_STEP][PASSED] - comment(">>> CASE E: Bỏ trống toàn bộ"): >>> CASE E: Bỏ trống toàn bộ
+
+25-08-2026T18:54:57 - [MESSAGE][INFO] - >>> CASE E: Bỏ trống toàn bộ
+
+25-08-2026T18:54:57 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:58 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:54:58 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:54:58 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:54:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:54:59 - [TEST_STEP][FAILED] - verifyTextPresent("Tạo tài khoản", false): Unable to verify text 'Tạo tài khoản' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Tạo tài khoản' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at TC02_DangKy_Validation.run(TC02_DangKy_Validation:112)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [13597b10ecf202d42217eeaafbff256e, findElement {value=body, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52715}, goog:processID: 19908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52715/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:4380/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 13597b10ecf202d42217eeaafbff256e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$S2QPSbEO.findElement(Unknown Source)
+	at com.kms.katalon.core.webui.common.WebUiCommonHelper.isTextPresent(WebUiCommonHelper.java:107)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:75)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at Script1724580000000.run(Script1724580000000.groovy:112)
+	... 13 more
+)
+
+25-08-2026T18:54:59 - [MESSAGE][WARNING] - Cannot take screenshot
+
+25-08-2026T18:54:59 - [MESSAGE][FAILED] - Unable to verify text 'Tạo tài khoản' is present  (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Tạo tài khoản' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at TC02_DangKy_Validation.run(TC02_DangKy_Validation:112)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [13597b10ecf202d42217eeaafbff256e, findElement {value=body, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52715}, goog:processID: 19908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52715/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:4380/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 13597b10ecf202d42217eeaafbff256e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$S2QPSbEO.findElement(Unknown Source)
+	at com.kms.katalon.core.webui.common.WebUiCommonHelper.isTextPresent(WebUiCommonHelper.java:107)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:75)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at Script1724580000000.run(Script1724580000000.groovy:112)
+	... 13 more
+)]]></system-out>
+         <system-err><![CDATA[25-08-2026T18:54:14 - [TEST_CASE][FAILED] - Test Cases/Auth/TC02_DangKy_Validation: Test Cases/Auth/TC02_DangKy_Validation FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to verify text 'Tạo tài khoản' is present 
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.verifyTextPresent(VerifyTextPresentKeyword.groovy:83)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword.execute(VerifyTextPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyTextPresent(WebUiBuiltInKeywords.groovy:1825)
+	at TC02_DangKy_Validation.run(TC02_DangKy_Validation:112)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [13597b10ecf202d42217eeaafbff256e, findElement {value=body, using=tag name}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52715}, goog:processID: 19908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52715/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:4380/session..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 13597b10ecf202d42217eeaafbff256e
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at org.openqa.selenium.remote.RemoteWebDriver$ByteBuddy$S2QPSbEO.findElement(Unknown Source)
+	at com.kms.katalon.core.webui.common.WebUiCommonHelper.isTextPresent(WebUiCommonHelper.java:107)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.doCall(VerifyTextPresentKeyword.groovy:75)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyTextPresentKeyword$_verifyTextPresent_closure1.call(VerifyTextPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC03_DangNhap_HopLe" time="27.072" classname="Test Cases/Auth/TC03_DangNhap_HopLe" status="FAILED" tag="auth,login,functional,high">
+         <failure type="FAILED" message="Test Cases/Auth/TC03_DangNhap_HopLe FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Unable to navigate to 'http://localhost:8000/login'&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)&#xa;	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)&#xa;	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)&#xa;	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:40)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)&#xa;	at S0825_0.run(S0825_0.groovy:40)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id&#xa;Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'&#xa;System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'&#xa;Driver info: com.kms.katalon.selenium.driver.CChromeDriver&#xa;Command: [c4986f37be11e8f43e64080e7ef70078, get {url=http://localhost:8000/login}]&#xa;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:25773}, goog:processID: 15712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:25773/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:42391/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#xa;Session ID: c4986f37be11e8f43e64080e7ef70078&#xa;	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)&#xa;	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)&#xa;	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)&#xa;	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)&#xa;	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)&#xa;	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:351)&#xa;	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1242)&#xa;	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)&#xa;	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)&#xa;	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)&#xa;	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)&#xa;	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$g4ijzUgC.to(Unknown Source)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.doCall(NavigateToUrlKeyword.groovy:96)&#xa;	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.call(NavigateToUrlKeyword.groovy)&#xa;	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)&#xa;	... 18 more&#xa;"/>
+         <system-out><![CDATA[25-08-2026T18:54:59 - [TEST_CASE][FAILED] - Test Cases/Auth/TC03_DangNhap_HopLe: Test Cases/Auth/TC03_DangNhap_HopLe FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to navigate to 'http://localhost:8000/login'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [c4986f37be11e8f43e64080e7ef70078, get {url=http://localhost:8000/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:25773}, goog:processID: 15712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:25773/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:42391/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4986f37be11e8f43e64080e7ef70078
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:351)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1242)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$g4ijzUgC.to(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.doCall(NavigateToUrlKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.call(NavigateToUrlKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more
+
+
+25-08-2026T18:54:59 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T18:54:59 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+25-08-2026T18:54:59 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T18:54:59 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T18:55:00 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T18:55:00 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:55:02 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T18:55:02 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:02 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:02 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME): Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:55:03 - [MESSAGE][PASSED] - Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T18:55:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:55:04 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T18:55:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:55:05 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T18:55:05 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:55:05 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T18:55:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:55:08 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T18:55:08 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:08 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:08 - [TEST_STEP][FAILED] - try: Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:32)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_FlashSale/btn_DangXuat' located by 'By.xpath: //form[@action[contains(.,'/logout')]]//button[@type='submit']' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.lambda$1(WebUIAbstractKeyword.java:119)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:49)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:44)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:116)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy54.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1724580000000.run(Script1724580000000.groovy:32)
+	... 13 more
+)
+
+25-08-2026T18:55:08 - [TEST_STEP][FAILED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:32)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_FlashSale/btn_DangXuat' located by 'By.xpath: //form[@action[contains(.,'/logout')]]//button[@type='submit']' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.lambda$1(WebUIAbstractKeyword.java:119)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:49)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:44)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:116)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy54.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1724580000000.run(Script1724580000000.groovy:32)
+	... 13 more
+)
+
+25-08-2026T18:55:18 - [MESSAGE][INFO] - [AI Self-Healing] Recovering element locator by using AI Self-Healing...
+
+25-08-2026T18:55:26 - [MESSAGE][INFO] - [AI Self-Healing] No possible locators found
+
+25-08-2026T18:55:26 - [MESSAGE][WARNING] - Cannot take screenshot
+
+25-08-2026T18:55:26 - [MESSAGE][FAILED] - Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to click on object 'Object Repository/Page_FlashSale/btn_DangXuat'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:32)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: 'Object Repository/Page_FlashSale/btn_DangXuat' located by 'By.xpath: //form[@action[contains(.,'/logout')]]//button[@type='submit']' not found
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementByNormalMethods(WebUiElementFinder.java:199)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:97)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:80)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElementsBySelectedMethod(WebUiElementFinder.java:75)
+	at com.kms.katalon.core.webui.model.WebUiElementFinder.findElement(WebUiElementFinder.java:49)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.basicFindElement(WebUiElementFinderWithTimeout.java:51)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.lambda$0(WebUiElementFinderWithTimeout.java:29)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.WebUiElementFinderWithTimeout.findElement(WebUiElementFinderWithTimeout.java:28)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.lambda$1(WebUIAbstractKeyword.java:119)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:49)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.retry(SeleniumActionRetryController.java:44)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIAbstractKeyword.findWebElement(WebUIAbstractKeyword.java:116)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword$_click_closure1.doCall(ClickKeyword.groovy:52)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at jdk.proxy2/jdk.proxy2.$Proxy54.execute(Unknown Source)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:96)
+	at com.kms.katalon.core.webui.model.SeleniumActionRetryController.performAction(SeleniumActionRetryController.java:83)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.doCall(WebUIKeywordMain.groovy:135)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain$_runKeywordUntilTimeout_closure1.call(WebUIKeywordMain.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeywordUntilTimeout(WebUIKeywordMain.groovy:133)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.click(ClickKeyword.groovy:72)
+	at com.kms.katalon.core.webui.keyword.builtin.ClickKeyword.execute(ClickKeyword.groovy:38)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.click(WebUiBuiltInKeywords.groovy:722)
+	at Script1724580000000.run(Script1724580000000.groovy:32)
+	... 13 more
+)
+
+25-08-2026T18:55:26 - [TEST_STEP][PASSED] - catch (Exception e): Tài khoản test đã tồn tại, tiếp tục test Login
+
+25-08-2026T18:55:26 - [TEST_STEP][PASSED] - comment("Tài khoản test đã tồn tại, tiếp tục test Login"): Tài khoản test đã tồn tại, tiếp tục test Login
+
+25-08-2026T18:55:26 - [MESSAGE][INFO] - Tài khoản test đã tồn tại, tiếp tục test Login
+
+25-08-2026T18:55:26 - [TEST_STEP][FAILED] - navigateToUrl(LOGIN_URL): Unable to navigate to 'http://localhost:8000/login' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to navigate to 'http://localhost:8000/login'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [c4986f37be11e8f43e64080e7ef70078, get {url=http://localhost:8000/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:25773}, goog:processID: 15712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:25773/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:42391/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4986f37be11e8f43e64080e7ef70078
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:351)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1242)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$g4ijzUgC.to(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.doCall(NavigateToUrlKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.call(NavigateToUrlKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at Script1724580000000.run(Script1724580000000.groovy:40)
+	... 13 more
+)
+
+25-08-2026T18:55:26 - [MESSAGE][WARNING] - Cannot take screenshot
+
+25-08-2026T18:55:26 - [MESSAGE][FAILED] - Unable to navigate to 'http://localhost:8000/login' (Root cause: com.kms.katalon.core.exception.StepFailedException: Unable to navigate to 'http://localhost:8000/login'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [c4986f37be11e8f43e64080e7ef70078, get {url=http://localhost:8000/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:25773}, goog:processID: 15712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:25773/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:42391/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4986f37be11e8f43e64080e7ef70078
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:351)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1242)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$g4ijzUgC.to(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.doCall(NavigateToUrlKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.call(NavigateToUrlKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at Script1724580000000.run(Script1724580000000.groovy:40)
+	... 13 more
+)]]></system-out>
+         <system-err><![CDATA[25-08-2026T18:54:59 - [TEST_CASE][FAILED] - Test Cases/Auth/TC03_DangNhap_HopLe: Test Cases/Auth/TC03_DangNhap_HopLe FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Unable to navigate to 'http://localhost:8000/login'
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.navigateToUrl(NavigateToUrlKeyword.groovy:102)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword.execute(NavigateToUrlKeyword.groovy:74)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:104)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.navigateToUrl(WebUiBuiltInKeywords.groovy:186)
+	at TC03_DangNhap_HopLe.run(TC03_DangNhap_HopLe:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:203)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:115)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:515)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:506)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:343)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:153)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:110)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:217)
+	at S0825_0.run(S0825_0.groovy:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+Caused by: org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [c4986f37be11e8f43e64080e7ef70078, get {url=http://localhost:8000/login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.174, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\ADMIN\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:25773}, goog:processID: 15712, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:25773/devtoo..., se:cdpVersion: 151.0.7922.174, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:42391/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c4986f37be11e8f43e64080e7ef70078
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:351)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteNavigation.to(RemoteWebDriver.java:1242)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.call(WebDriverDecorator.java:326)
+	at org.openqa.selenium.support.decorators.DefaultDecorated.call(DefaultDecorated.java:48)
+	at org.openqa.selenium.support.decorators.WebDriverDecorator.lambda$createProxyFactory$0(WebDriverDecorator.java:416)
+	at net.bytebuddy.renamed.java.lang.Object$ByteBuddy$g4ijzUgC.to(Unknown Source)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.doCall(NavigateToUrlKeyword.groovy:96)
+	at com.kms.katalon.core.webui.keyword.builtin.NavigateToUrlKeyword$_navigateToUrl_closure1.call(NavigateToUrlKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	... 18 more]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC04_DangNhap_Validation" time="26.427" classname="Test Cases/Auth/TC04_DangNhap_Validation" status="PASSED" tag="auth,login,validation,high">
+         <system-out><![CDATA[25-08-2026T18:55:26 - [TEST_CASE][PASSED] - Test Cases/Auth/TC04_DangNhap_Validation: Test Cases/Auth/TC04_DangNhap_Validation
+
+25-08-2026T18:55:26 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T18:55:26 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+25-08-2026T18:55:26 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T18:55:26 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T18:55:28 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T18:55:28 - [TEST_STEP][PASSED] - comment(">>> CASE A: Mật khẩu sai"): >>> CASE A: Mật khẩu sai
+
+25-08-2026T18:55:28 - [MESSAGE][INFO] - >>> CASE A: Mật khẩu sai
+
+25-08-2026T18:55:28 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:29 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:29 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:29 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:30 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:30 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "wrong_password_999"): Text 'wrong_password_999' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:31 - [MESSAGE][PASSED] - Text 'wrong_password_999' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:31 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:33 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:33 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:33 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:33 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:34 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:34 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T18:55:34 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T18:55:34 - [TEST_STEP][PASSED] - verifyTextPresent("Email hoặc mật khẩu không chính xác", false): Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T18:55:34 - [MESSAGE][PASSED] - Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T18:55:34 - [TEST_STEP][PASSED] - comment(">>> CASE B: Email không tồn tại"): >>> CASE B: Email không tồn tại
+
+25-08-2026T18:55:34 - [MESSAGE][INFO] - >>> CASE B: Email không tồn tại
+
+25-08-2026T18:55:34 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:35 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:35 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:35 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:35 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), "khongtontai@nowhere.com"): Text 'khongtontai@nowhere.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:36 - [MESSAGE][PASSED] - Text 'khongtontai@nowhere.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:36 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:37 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:40 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:40 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:40 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:40 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:41 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:41 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T18:55:41 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T18:55:41 - [TEST_STEP][PASSED] - verifyTextPresent("Email hoặc mật khẩu không chính xác", false): Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T18:55:41 - [MESSAGE][PASSED] - Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T18:55:41 - [TEST_STEP][PASSED] - comment(">>> CASE C: Bỏ trống email"): >>> CASE C: Bỏ trống email
+
+25-08-2026T18:55:41 - [MESSAGE][INFO] - >>> CASE C: Bỏ trống email
+
+25-08-2026T18:55:41 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:42 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:42 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:43 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:43 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Page_Login/input_Email")): Text of object 'Object Repository/Page_Login/input_Email' is cleared
+
+25-08-2026T18:55:43 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login/input_Email' is cleared
+
+25-08-2026T18:55:43 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:44 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:44 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:44 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:44 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:45 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:45 - [TEST_STEP][PASSED] - comment(">>> CASE D: Bỏ trống mật khẩu"): >>> CASE D: Bỏ trống mật khẩu
+
+25-08-2026T18:55:45 - [MESSAGE][INFO] - >>> CASE D: Bỏ trống mật khẩu
+
+25-08-2026T18:55:45 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:46 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:46 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:46 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:47 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:47 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Page_Login/input_Password")): Text of object 'Object Repository/Page_Login/input_Password' is cleared
+
+25-08-2026T18:55:47 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login/input_Password' is cleared
+
+25-08-2026T18:55:47 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:48 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:48 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:48 - [TEST_STEP][PASSED] - comment(">>> CASE E: Email sai format"): >>> CASE E: Email sai format
+
+25-08-2026T18:55:48 - [MESSAGE][INFO] - >>> CASE E: Email sai format
+
+25-08-2026T18:55:48 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:49 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:49 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:49 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), "khong-phai-email"): Text 'khong-phai-email' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:51 - [MESSAGE][PASSED] - Text 'khong-phai-email' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:52 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:52 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:52 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:55:52 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:52 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:55:52 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T18:55:53 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC05_DangXuat" time="15.711" classname="Test Cases/Auth/TC05_DangXuat" status="PASSED" tag="auth,logout,functional,high">
+         <system-out><![CDATA[25-08-2026T18:55:53 - [TEST_CASE][PASSED] - Test Cases/Auth/TC05_DangXuat: Test Cases/Auth/TC05_DangXuat
+
+25-08-2026T18:55:53 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T18:55:53 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T18:55:53 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T18:55:54 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T18:55:54 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:55 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T18:55:55 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:55:55 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:55:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:56 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T18:55:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:57 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T18:55:57 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:56:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T18:56:02 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:56:02 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:56:02 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng xuất", false): Text 'Đăng xuất' is present on page 
+
+25-08-2026T18:56:02 - [MESSAGE][PASSED] - Text 'Đăng xuất' is present on page 
+
+25-08-2026T18:56:02 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:56:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T18:56:05 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:56:05 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:56:05 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:56:06 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:56:06 - [TEST_STEP][PASSED] - verifyTextPresent("Bạn đã đăng xuất", false): Text 'Bạn đã đăng xuất' is present on page 
+
+25-08-2026T18:56:06 - [MESSAGE][PASSED] - Text 'Bạn đã đăng xuất' is present on page 
+
+25-08-2026T18:56:06 - [TEST_STEP][PASSED] - navigateToUrl(FLASH_SALE_URL): Navigate to 'http://localhost:8000/flash-sale' successfully
+
+25-08-2026T18:56:07 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/flash-sale' successfully
+
+25-08-2026T18:56:07 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T18:56:07 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T18:56:07 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:56:08 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T18:56:08 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T18:56:08 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[25-08-2026T18:53:49 - [TEST_SUITE][FAILED] - TS_Auth_DangKy_DangNhap: null]]></system-out>
+      <system-err><![CDATA[25-08-2026T18:53:49 - [TEST_SUITE][FAILED] - TS_Auth_DangKy_DangNhap: null]]></system-err>
+   </testsuite>
+</testsuites>

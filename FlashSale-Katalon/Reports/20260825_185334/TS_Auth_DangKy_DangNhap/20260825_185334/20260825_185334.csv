@@ -1,0 +1,160 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Auth_DangKy_DangNhap,Chrome 151.0.7922.174,"Test Suite chạy toàn bộ chức năng Đăng ký, Đăng nhập, Đăng xuất. Chạy theo thứ tự: Đăng ký → Validation Đăng ký → Đăng nhập → Validation Đăng nhập → Đăng xuất.",,25-08-2026 18:53:49,25-08-2026 18:56:08,2m - 19.651s,FAILED
+,,,,,,,
+Test Cases/Auth/TC01_DangKy_HopLe,Chrome 151.0.7922.174,Đăng ký tài khoản mới với đầy đủ thông tin hợp lệ. Verify redirect về Flash Sale và hiển thị Đăng xuất.,"auth,register,functional,high",25-08-2026 18:53:49,25-08-2026 18:54:14,24.925s,PASSED
+"openBrowser("""")",Chrome 151.0.7922.174,,,25-08-2026 18:53:51,25-08-2026 18:53:58,7.823s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:53:58,25-08-2026 18:54:01,2.117s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:01,25-08-2026 18:54:01,0.304s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:01,25-08-2026 18:54:01,0.403s,PASSED
+"uniqueEmail = ""katalon_"" + System.currentTimeMillis() + ""@test.com""",Chrome 151.0.7922.174,,,25-08-2026 18:54:01,25-08-2026 18:54:01,0.015s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), TEST_NAME)",Chrome 151.0.7922.174,,,25-08-2026 18:54:01,25-08-2026 18:54:03,1.349s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), uniqueEmail)",Chrome 151.0.7922.174,,,25-08-2026 18:54:03,25-08-2026 18:54:04,0.896s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:04,25-08-2026 18:54:04,0.798s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:04,25-08-2026 18:54:06,1.243s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:06,25-08-2026 18:54:09,3.287s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:09,25-08-2026 18:54:09,0.019s,PASSED
+"verifyTextPresent(""Đăng ký tài khoản thành công"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:09,25-08-2026 18:54:09,0.456s,PASSED
+"verifyTextPresent(""Tạo Flash Sale Mới"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:09,25-08-2026 18:54:10,0.327s,PASSED
+"verifyTextPresent(""Xin chào"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:10,25-08-2026 18:54:10,0.449s,PASSED
+"verifyTextPresent(""Đăng xuất"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:10,25-08-2026 18:54:11,0.497s,PASSED
+"click(findTestObject(""Object Repository/Page_FlashSale/btn_DangXuat""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:11,25-08-2026 18:54:11,0.645s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:11,25-08-2026 18:54:14,2.719s,PASSED
+closeBrowser(),Chrome 151.0.7922.174,,,25-08-2026 18:54:14,25-08-2026 18:54:14,0.317s,PASSED
+,,,,,,,
+Test Cases/Auth/TC02_DangKy_Validation,Chrome 151.0.7922.174,"Kiểm tra validation đăng ký: email trùng, mật khẩu không khớp, mật khẩu ngắn, email sai format, bỏ trống.","auth,register,validation,medium",25-08-2026 18:54:14,25-08-2026 18:54:59,44.719s,FAILED
+"openBrowser("""")",Chrome 151.0.7922.174,,,25-08-2026 18:54:15,25-08-2026 18:54:16,1.643s,PASSED
+"comment("">>> CASE A: Đăng ký email đã tồn tại"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:16,25-08-2026 18:54:16,0.111s,PASSED
+"duplicateEmail = ""duplicate_"" + System.currentTimeMillis() + ""@test.com""",Chrome 151.0.7922.174,,,25-08-2026 18:54:16,25-08-2026 18:54:16,0.009s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:16,25-08-2026 18:54:18,1.555s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:18,25-08-2026 18:54:18,0.066s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), ""User Lần 1"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:18,25-08-2026 18:54:19,1.358s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), duplicateEmail)",Chrome 151.0.7922.174,,,25-08-2026 18:54:19,25-08-2026 18:54:21,1.261s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:21,25-08-2026 18:54:22,1.217s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:22,25-08-2026 18:54:23,1.039s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:23,25-08-2026 18:54:26,3.417s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:26,25-08-2026 18:54:26,0.015s,PASSED
+"click(findTestObject(""Object Repository/Page_FlashSale/btn_DangXuat""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:26,25-08-2026 18:54:29,2.859s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:29,25-08-2026 18:54:29,0.027s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:29,25-08-2026 18:54:30,1.156s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:30,25-08-2026 18:54:30,0.019s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), ""User Lần 2"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:30,25-08-2026 18:54:31,1.062s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), duplicateEmail)",Chrome 151.0.7922.174,,,25-08-2026 18:54:31,25-08-2026 18:54:32,0.919s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:32,25-08-2026 18:54:33,0.846s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:54:33,25-08-2026 18:54:34,0.847s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:34,25-08-2026 18:54:36,2.493s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:36,25-08-2026 18:54:36,0.013s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_Register/div_ErrorMessage""), TIMEOUT)",Chrome 151.0.7922.174,,,25-08-2026 18:54:36,25-08-2026 18:54:37,0.433s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:37,25-08-2026 18:54:37,0.338s,PASSED
+"comment("">>> CASE B: Mật khẩu xác nhận không khớp"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:37,25-08-2026 18:54:37,0.010s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:37,25-08-2026 18:54:38,1.098s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:38,25-08-2026 18:54:38,0.026s,PASSED
+"emailB = ""caseB_"" + System.currentTimeMillis() + ""@test.com""",Chrome 151.0.7922.174,,,25-08-2026 18:54:38,25-08-2026 18:54:38,0.013s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), ""User Case B"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:38,25-08-2026 18:54:40,1.122s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), emailB)",Chrome 151.0.7922.174,,,25-08-2026 18:54:40,25-08-2026 18:54:41,1.001s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:41,25-08-2026 18:54:42,1.066s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), ""wrongconfirm456"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:42,25-08-2026 18:54:43,0.992s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:43,25-08-2026 18:54:45,1.956s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:45,25-08-2026 18:54:45,0.016s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_Register/div_ErrorMessage""), TIMEOUT)",Chrome 151.0.7922.174,,,25-08-2026 18:54:45,25-08-2026 18:54:45,0.382s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:45,25-08-2026 18:54:45,0.302s,PASSED
+"comment("">>> CASE C: Mật khẩu quá ngắn"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:45,25-08-2026 18:54:45,0.012s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:45,25-08-2026 18:54:46,0.732s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:46,25-08-2026 18:54:46,0.016s,PASSED
+"emailC = ""caseC_"" + System.currentTimeMillis() + ""@test.com""",Chrome 151.0.7922.174,,,25-08-2026 18:54:46,25-08-2026 18:54:46,0.002s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), ""User Case C"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:46,25-08-2026 18:54:47,0.981s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), emailC)",Chrome 151.0.7922.174,,,25-08-2026 18:54:47,25-08-2026 18:54:48,1.095s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), ""123"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:48,25-08-2026 18:54:49,1.038s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), ""123"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:49,25-08-2026 18:54:50,1.041s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:50,25-08-2026 18:54:51,0.541s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:51,25-08-2026 18:54:51,0.290s,PASSED
+"comment("">>> CASE D: Email không đúng format"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:51,25-08-2026 18:54:51,0.009s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:51,25-08-2026 18:54:52,1.343s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:52,25-08-2026 18:54:52,0.018s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), ""User Case D"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:52,25-08-2026 18:54:53,0.999s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), ""khong-phai-email"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:53,25-08-2026 18:54:54,0.853s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:54,25-08-2026 18:54:55,0.901s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:55,25-08-2026 18:54:56,0.949s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:56,25-08-2026 18:54:57,0.491s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:57,25-08-2026 18:54:57,0.306s,PASSED
+"comment("">>> CASE E: Bỏ trống toàn bộ"")",Chrome 151.0.7922.174,,,25-08-2026 18:54:57,25-08-2026 18:54:57,0.004s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:54:57,25-08-2026 18:54:58,1.145s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:54:58,25-08-2026 18:54:58,0.027s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:54:58,25-08-2026 18:54:59,0.666s,PASSED
+"verifyTextPresent(""Tạo tài khoản"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:54:59,25-08-2026 18:54:59,0.295s,FAILED
+,,,,,,,
+Test Cases/Auth/TC03_DangNhap_HopLe,Chrome 151.0.7922.174,"Đăng nhập bằng email và mật khẩu đúng. Verify redirect về Flash Sale, hiển thị tên user và nút Đăng xuất.","auth,login,functional,high",25-08-2026 18:54:59,25-08-2026 18:55:26,27.072s,FAILED
+"openBrowser("""")",Chrome 151.0.7922.174,,,25-08-2026 18:54:59,25-08-2026 18:55:00,1.281s,PASSED
+navigateToUrl(REGISTER_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:00,25-08-2026 18:55:02,1.378s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:02,25-08-2026 18:55:02,0.029s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Name""), TEST_NAME)",Chrome 151.0.7922.174,,,25-08-2026 18:55:02,25-08-2026 18:55:03,0.959s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Email""), TEST_EMAIL)",Chrome 151.0.7922.174,,,25-08-2026 18:55:03,25-08-2026 18:55:04,0.831s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_Password""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:55:04,25-08-2026 18:55:05,0.861s,PASSED
+"setText(findTestObject(""Object Repository/Page_Register/input_PasswordConfirmation""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:55:05,25-08-2026 18:55:05,0.961s,PASSED
+"click(findTestObject(""Object Repository/Page_Register/btn_DangKy""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:05,25-08-2026 18:55:08,2.159s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:08,25-08-2026 18:55:08,0.015s,PASSED
+try,Chrome 151.0.7922.174,,,25-08-2026 18:55:08,25-08-2026 18:55:26,18.415s,FAILED
+catch (Exception e),Chrome 151.0.7922.174,,,25-08-2026 18:55:26,25-08-2026 18:55:26,0.005s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:26,25-08-2026 18:55:26,0.016s,FAILED
+,,,,,,,
+Test Cases/Auth/TC04_DangNhap_Validation,Chrome 151.0.7922.174,"Kiểm tra đăng nhập không hợp lệ: sai mật khẩu, email không tồn tại, bỏ trống email, bỏ trống mật khẩu, email sai format.","auth,login,validation,high",25-08-2026 18:55:26,25-08-2026 18:55:53,26.427s,PASSED
+"openBrowser("""")",Chrome 151.0.7922.174,,,25-08-2026 18:55:26,25-08-2026 18:55:28,1.313s,PASSED
+"comment("">>> CASE A: Mật khẩu sai"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:28,25-08-2026 18:55:28,0.006s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:28,25-08-2026 18:55:29,1.537s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:29,25-08-2026 18:55:29,0.034s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Email""), TEST_EMAIL)",Chrome 151.0.7922.174,,,25-08-2026 18:55:29,25-08-2026 18:55:30,0.902s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Password""), ""wrong_password_999"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:30,25-08-2026 18:55:31,0.873s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:31,25-08-2026 18:55:33,2.275s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:33,25-08-2026 18:55:33,0.012s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:33,25-08-2026 18:55:34,0.441s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_Login/div_ErrorMessage""), TIMEOUT)",Chrome 151.0.7922.174,,,25-08-2026 18:55:34,25-08-2026 18:55:34,0.294s,PASSED
+"verifyTextPresent(""Email hoặc mật khẩu không chính xác"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:34,25-08-2026 18:55:34,0.296s,PASSED
+"comment("">>> CASE B: Email không tồn tại"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:34,25-08-2026 18:55:34,0.003s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:34,25-08-2026 18:55:35,0.716s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:35,25-08-2026 18:55:35,0.018s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Email""), ""khongtontai@nowhere.com"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:35,25-08-2026 18:55:36,1.021s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Password""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:36,25-08-2026 18:55:37,1.038s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:37,25-08-2026 18:55:40,3.081s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:40,25-08-2026 18:55:40,0.019s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:40,25-08-2026 18:55:41,0.534s,PASSED
+"verifyElementPresent(findTestObject(""Object Repository/Page_Login/div_ErrorMessage""), TIMEOUT)",Chrome 151.0.7922.174,,,25-08-2026 18:55:41,25-08-2026 18:55:41,0.289s,PASSED
+"verifyTextPresent(""Email hoặc mật khẩu không chính xác"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:41,25-08-2026 18:55:41,0.316s,PASSED
+"comment("">>> CASE C: Bỏ trống email"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:41,25-08-2026 18:55:41,0.006s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:41,25-08-2026 18:55:42,1.228s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:42,25-08-2026 18:55:43,0.030s,PASSED
+"clearText(findTestObject(""Object Repository/Page_Login/input_Email""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:43,25-08-2026 18:55:43,0.545s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Password""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:43,25-08-2026 18:55:44,0.819s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:44,25-08-2026 18:55:44,0.435s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:44,25-08-2026 18:55:45,0.294s,PASSED
+"comment("">>> CASE D: Bỏ trống mật khẩu"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:45,25-08-2026 18:55:45,0.011s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:45,25-08-2026 18:55:46,0.981s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:46,25-08-2026 18:55:46,0.020s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Email""), TEST_EMAIL)",Chrome 151.0.7922.174,,,25-08-2026 18:55:46,25-08-2026 18:55:47,1.088s,PASSED
+"clearText(findTestObject(""Object Repository/Page_Login/input_Password""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:47,25-08-2026 18:55:47,0.380s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:47,25-08-2026 18:55:48,0.450s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:48,25-08-2026 18:55:48,0.300s,PASSED
+"comment("">>> CASE E: Email sai format"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:48,25-08-2026 18:55:48,0.006s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:48,25-08-2026 18:55:49,1.540s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:49,25-08-2026 18:55:49,0.031s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Email""), ""khong-phai-email"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:49,25-08-2026 18:55:51,1.135s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Password""), ""password123"")",Chrome 151.0.7922.174,,,25-08-2026 18:55:51,25-08-2026 18:55:52,1.004s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:52,25-08-2026 18:55:52,0.400s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:55:52,25-08-2026 18:55:52,0.295s,PASSED
+closeBrowser(),Chrome 151.0.7922.174,,,25-08-2026 18:55:52,25-08-2026 18:55:53,0.291s,PASSED
+,,,,,,,
+Test Cases/Auth/TC05_DangXuat,Chrome 151.0.7922.174,"Đăng xuất sau khi đăng nhập. Verify redirect về trang Login, hiển thị thông báo ""Bạn đã đăng xuất"" và session bị hủy.","auth,logout,functional,high",25-08-2026 18:55:53,25-08-2026 18:56:08,15.711s,PASSED
+"openBrowser("""")",Chrome 151.0.7922.174,,,25-08-2026 18:55:53,25-08-2026 18:55:54,1.170s,PASSED
+navigateToUrl(LOGIN_URL),Chrome 151.0.7922.174,,,25-08-2026 18:55:54,25-08-2026 18:55:55,1.320s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:55:55,25-08-2026 18:55:55,0.033s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Email""), TEST_EMAIL)",Chrome 151.0.7922.174,,,25-08-2026 18:55:55,25-08-2026 18:55:56,1.060s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login/input_Password""), TEST_PASSWORD)",Chrome 151.0.7922.174,,,25-08-2026 18:55:56,25-08-2026 18:55:57,1.162s,PASSED
+"click(findTestObject(""Object Repository/Page_Login/btn_DangNhap""))",Chrome 151.0.7922.174,,,25-08-2026 18:55:57,25-08-2026 18:56:02,4.333s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:56:02,25-08-2026 18:56:02,0.016s,PASSED
+"verifyTextPresent(""Đăng xuất"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:56:02,25-08-2026 18:56:02,0.320s,PASSED
+"click(findTestObject(""Object Repository/Page_FlashSale/btn_DangXuat""))",Chrome 151.0.7922.174,,,25-08-2026 18:56:02,25-08-2026 18:56:05,3.444s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:56:05,25-08-2026 18:56:05,0.017s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:56:05,25-08-2026 18:56:06,0.516s,PASSED
+"verifyTextPresent(""Bạn đã đăng xuất"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:56:06,25-08-2026 18:56:06,0.328s,PASSED
+navigateToUrl(FLASH_SALE_URL),Chrome 151.0.7922.174,,,25-08-2026 18:56:06,25-08-2026 18:56:07,1.060s,PASSED
+waitForPageLoad(TIMEOUT),Chrome 151.0.7922.174,,,25-08-2026 18:56:07,25-08-2026 18:56:07,0.015s,PASSED
+"verifyTextPresent(""Đăng nhập"", false)",Chrome 151.0.7922.174,,,25-08-2026 18:56:07,25-08-2026 18:56:08,0.532s,PASSED
+closeBrowser(),Chrome 151.0.7922.174,,,25-08-2026 18:56:08,25-08-2026 18:56:08,0.305s,PASSED

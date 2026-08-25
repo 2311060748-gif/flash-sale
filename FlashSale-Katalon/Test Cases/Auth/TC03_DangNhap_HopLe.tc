@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Đăng nhập bằng email và mật khẩu đúng. Verify redirect về Flash Sale, hiển thị tên user và nút Đăng xuất.</description>
+   <name>TC03_DangNhap_HopLe</name>
+   <tag>auth,login,functional,high</tag>
+   <comment>Priority: High | Type: Functional Test</comment>
+   <testCaseGuid>tc-auth-03-login-valid</testCaseGuid>
+</TestCaseEntity>

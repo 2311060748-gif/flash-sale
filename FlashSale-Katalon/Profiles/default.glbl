@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Cấu hình mặc định cho Flash Sale Auth Tests</description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description>URL gốc của ứng dụng</description>
+      <initValue>'http://localhost:8000'</initValue>
+      <name>BASE_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>URL trang đăng nhập</description>
+      <initValue>'http://localhost:8000/login'</initValue>
+      <name>LOGIN_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>URL trang đăng ký</description>
+      <initValue>'http://localhost:8000/register'</initValue>
+      <name>REGISTER_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>URL trang Flash Sale chính</description>
+      <initValue>'http://localhost:8000/flash-sale'</initValue>
+      <name>FLASH_SALE_URL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Email tài khoản test</description>
+      <initValue>'test@flashsale.com'</initValue>
+      <name>TEST_EMAIL</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Mật khẩu tài khoản test</description>
+      <initValue>'password123'</initValue>
+      <name>TEST_PASSWORD</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Tên tài khoản test</description>
+      <initValue>'Test User Katalon'</initValue>
+      <name>TEST_NAME</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Thời gian chờ mặc định (giây)</description>
+      <initValue>10</initValue>
+      <name>TIMEOUT</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

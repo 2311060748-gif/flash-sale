@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Auth_DangKy_DangNhap" time="125.181" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_Auth_DangKy_DangNhap" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0" time="125.181" timestamp="2026-08-25T09:36:01.573Z" hostname="Anh Quân - DESKTOP-9OPO8VR" id="Test Suites/TS_Auth_DangKy_DangNhap" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_163556\\TS_Auth_DangKy_DangNhap\\20260825_163556"/>
+         <property name="logFiles" value="C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_163556\\TS_Auth_DangKy_DangNhap\\20260825_163556\\console0.log, C:\\xampp\\htdocs\\flash-sale\\FlashSale-Katalon\\Reports\\20260825_163556\\TS_Auth_DangKy_DangNhap\\20260825_163556\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="Anh Quân - DESKTOP-9OPO8VR"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="11.4.0"/>
+         <property name="browser" value="Chrome 151.0.7922.172"/>
+         <property name="userFullName" value="Anh Quân Trần"/>
+         <property name="hostAddress" value="172.20.10.8"/>
+         <property name="sessionId" value="75216fd62c69812120b080c6ee9d181a"/>
+         <property name="projectName" value="FlashSale-Auth-Tests"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Auth/TC01_DangKy_HopLe" time="50.132" classname="Test Cases/Auth/TC01_DangKy_HopLe" status="PASSED" tag="auth,register,functional,high">
+         <system-out><![CDATA[25-08-2026T16:36:01 - [TEST_CASE][PASSED] - Test Cases/Auth/TC01_DangKy_HopLe: Test Cases/Auth/TC01_DangKy_HopLe
+
+25-08-2026T16:36:02 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T16:36:02 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T16:36:02 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T16:36:05 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T16:36:05 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:36:36 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:36:36 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:36:36 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:36:36 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:36:36 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:36:36 - [TEST_STEP][PASSED] - uniqueEmail = "katalon_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T16:36:36 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME): Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:36:37 - [MESSAGE][PASSED] - Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:36:37 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), uniqueEmail): Text 'katalon_1787650596838@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:36:38 - [MESSAGE][PASSED] - Text 'katalon_1787650596838@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:36:38 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:36:39 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:36:39 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:36:39 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:36:39 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:36:48 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:36:48 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:36:48 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:36:48 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng ký tài khoản thành công", false): Text 'Đăng ký tài khoản thành công' is present on page 
+
+25-08-2026T16:36:48 - [MESSAGE][PASSED] - Text 'Đăng ký tài khoản thành công' is present on page 
+
+25-08-2026T16:36:48 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo Flash Sale Mới", false): Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T16:36:49 - [MESSAGE][PASSED] - Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T16:36:49 - [TEST_STEP][PASSED] - verifyTextPresent("Xin chào", false): Text 'Xin chào' is present on page 
+
+25-08-2026T16:36:49 - [MESSAGE][PASSED] - Text 'Xin chào' is present on page 
+
+25-08-2026T16:36:49 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng xuất", false): Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:36:49 - [MESSAGE][PASSED] - Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:36:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:36:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:36:50 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:36:51 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:36:51 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T16:36:51 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC02_DangKy_Validation" time="30.608" classname="Test Cases/Auth/TC02_DangKy_Validation" status="PASSED" tag="auth,register,validation,medium">
+         <system-out><![CDATA[25-08-2026T16:36:51 - [TEST_CASE][PASSED] - Test Cases/Auth/TC02_DangKy_Validation: Test Cases/Auth/TC02_DangKy_Validation
+
+25-08-2026T16:36:52 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T16:36:52 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T16:36:52 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T16:36:53 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T16:36:53 - [TEST_STEP][PASSED] - comment(">>> CASE A: Đăng ký email đã tồn tại"): >>> CASE A: Đăng ký email đã tồn tại
+
+25-08-2026T16:36:53 - [MESSAGE][INFO] - >>> CASE A: Đăng ký email đã tồn tại
+
+25-08-2026T16:36:53 - [TEST_STEP][PASSED] - duplicateEmail = "duplicate_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T16:36:53 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:36:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:36:54 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:36:54 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:36:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 1"): Text 'User Lần 1' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:36:55 - [MESSAGE][PASSED] - Text 'User Lần 1' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:36:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail): Text 'duplicate_1787650613086@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:36:56 - [MESSAGE][PASSED] - Text 'duplicate_1787650613086@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:36:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:36:56 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:36:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:36:57 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:36:57 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:36:59 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:36:59 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:36:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:36:59 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:01 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:01 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:01 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:02 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:02 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:02 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:02 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Lần 2"): Text 'User Lần 2' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:03 - [MESSAGE][PASSED] - Text 'User Lần 2' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), duplicateEmail): Text 'duplicate_1787650613086@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:03 - [MESSAGE][PASSED] - Text 'duplicate_1787650613086@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:04 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:05 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:05 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:05 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:05 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:05 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T16:37:07 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T16:37:07 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:07 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:07 - [TEST_STEP][PASSED] - comment(">>> CASE B: Mật khẩu xác nhận không khớp"): >>> CASE B: Mật khẩu xác nhận không khớp
+
+25-08-2026T16:37:07 - [MESSAGE][INFO] - >>> CASE B: Mật khẩu xác nhận không khớp
+
+25-08-2026T16:37:07 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:08 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:08 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:08 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:08 - [TEST_STEP][PASSED] - emailB = "caseB_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T16:37:08 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case B"): Text 'User Case B' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:09 - [MESSAGE][PASSED] - Text 'User Case B' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:09 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), emailB): Text 'caseB_1787650628186@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:09 - [MESSAGE][PASSED] - Text 'caseB_1787650628186@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:09 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:10 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:10 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "wrongconfirm456"): Text 'wrongconfirm456' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:11 - [MESSAGE][PASSED] - Text 'wrongconfirm456' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:11 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:12 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:12 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:12 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:12 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Register/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T16:37:12 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Register/div_ErrorMessage' is present
+
+25-08-2026T16:37:12 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:13 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:13 - [TEST_STEP][PASSED] - comment(">>> CASE C: Mật khẩu quá ngắn"): >>> CASE C: Mật khẩu quá ngắn
+
+25-08-2026T16:37:13 - [MESSAGE][INFO] - >>> CASE C: Mật khẩu quá ngắn
+
+25-08-2026T16:37:13 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:13 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:13 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:13 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:13 - [TEST_STEP][PASSED] - emailC = "caseC_" + System.currentTimeMillis() + "@test.com": null
+
+25-08-2026T16:37:13 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case C"): Text 'User Case C' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:14 - [MESSAGE][PASSED] - Text 'User Case C' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:14 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), emailC): Text 'caseC_1787650633531@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:15 - [MESSAGE][PASSED] - Text 'caseC_1787650633531@test.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:15 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "123"): Text '123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:15 - [MESSAGE][PASSED] - Text '123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:15 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "123"): Text '123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:16 - [MESSAGE][PASSED] - Text '123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:16 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:16 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:16 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:16 - [TEST_STEP][PASSED] - comment(">>> CASE D: Email không đúng format"): >>> CASE D: Email không đúng format
+
+25-08-2026T16:37:16 - [MESSAGE][INFO] - >>> CASE D: Email không đúng format
+
+25-08-2026T16:37:16 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:17 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:17 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:17 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:17 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), "User Case D"): Text 'User Case D' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:18 - [MESSAGE][PASSED] - Text 'User Case D' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), "khong-phai-email"): Text 'khong-phai-email' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:19 - [MESSAGE][PASSED] - Text 'khong-phai-email' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:19 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:20 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:20 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:20 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:21 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:21 - [TEST_STEP][PASSED] - comment(">>> CASE E: Bỏ trống toàn bộ"): >>> CASE E: Bỏ trống toàn bộ
+
+25-08-2026T16:37:21 - [MESSAGE][INFO] - >>> CASE E: Bỏ trống toàn bộ
+
+25-08-2026T16:37:21 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:21 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:21 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:21 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:21 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:22 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:22 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo tài khoản", false): Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:22 - [MESSAGE][PASSED] - Text 'Tạo tài khoản' is present on page 
+
+25-08-2026T16:37:22 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T16:37:22 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC03_DangNhap_HopLe" time="15.196" classname="Test Cases/Auth/TC03_DangNhap_HopLe" status="PASSED" tag="auth,login,functional,high">
+         <system-out><![CDATA[25-08-2026T16:37:22 - [TEST_CASE][PASSED] - Test Cases/Auth/TC03_DangNhap_HopLe: Test Cases/Auth/TC03_DangNhap_HopLe
+
+25-08-2026T16:37:22 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T16:37:22 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T16:37:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T16:37:23 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T16:37:23 - [TEST_STEP][PASSED] - navigateToUrl(REGISTER_URL): Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:24 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/register' successfully
+
+25-08-2026T16:37:24 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:24 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:24 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Name"), TEST_NAME): Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:25 - [MESSAGE][PASSED] - Text 'Test User Katalon' is set on object 'Object Repository/Page_Register/input_Name'
+
+25-08-2026T16:37:25 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:26 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Register/input_Email'
+
+25-08-2026T16:37:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:27 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_Password'
+
+25-08-2026T16:37:27 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Register/input_PasswordConfirmation"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:27 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Register/input_PasswordConfirmation'
+
+25-08-2026T16:37:27 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Register/btn_DangKy")): Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:29 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Register/btn_DangKy' is clicked on
+
+25-08-2026T16:37:29 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:29 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:29 - [TEST_STEP][PASSED] - try: Wait for page load successfully
+
+25-08-2026T16:37:29 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:30 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:30 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:31 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:31 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:32 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:32 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:32 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:32 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:32 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:32 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:33 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:33 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:34 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:34 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:36 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:36 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:36 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:36 - [TEST_STEP][PASSED] - verifyTextPresent("Tạo Flash Sale Mới", false): Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T16:37:36 - [MESSAGE][PASSED] - Text 'Tạo Flash Sale Mới' is present on page 
+
+25-08-2026T16:37:36 - [TEST_STEP][PASSED] - verifyTextPresent("Xin chào", false): Text 'Xin chào' is present on page 
+
+25-08-2026T16:37:36 - [MESSAGE][PASSED] - Text 'Xin chào' is present on page 
+
+25-08-2026T16:37:36 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng xuất", false): Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:37:37 - [MESSAGE][PASSED] - Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:37:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:37 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:37:37 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:37 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:37 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T16:37:37 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC04_DangNhap_Validation" time="18.631" classname="Test Cases/Auth/TC04_DangNhap_Validation" status="PASSED" tag="auth,login,validation,high">
+         <system-out><![CDATA[25-08-2026T16:37:37 - [TEST_CASE][PASSED] - Test Cases/Auth/TC04_DangNhap_Validation: Test Cases/Auth/TC04_DangNhap_Validation
+
+25-08-2026T16:37:37 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T16:37:37 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T16:37:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T16:37:38 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T16:37:38 - [TEST_STEP][PASSED] - comment(">>> CASE A: Mật khẩu sai"): >>> CASE A: Mật khẩu sai
+
+25-08-2026T16:37:38 - [MESSAGE][INFO] - >>> CASE A: Mật khẩu sai
+
+25-08-2026T16:37:38 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:39 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:39 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:39 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:39 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:40 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:40 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "wrong_password_999"): Text 'wrong_password_999' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:41 - [MESSAGE][PASSED] - Text 'wrong_password_999' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:41 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:42 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:42 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:42 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:42 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:43 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:43 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T16:37:43 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T16:37:43 - [TEST_STEP][PASSED] - verifyTextPresent("Email hoặc mật khẩu không chính xác", false): Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T16:37:43 - [MESSAGE][PASSED] - Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T16:37:43 - [TEST_STEP][PASSED] - comment(">>> CASE B: Email không tồn tại"): >>> CASE B: Email không tồn tại
+
+25-08-2026T16:37:43 - [MESSAGE][INFO] - >>> CASE B: Email không tồn tại
+
+25-08-2026T16:37:43 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:44 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:44 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:44 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:44 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), "khongtontai@nowhere.com"): Text 'khongtontai@nowhere.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:45 - [MESSAGE][PASSED] - Text 'khongtontai@nowhere.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:45 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:45 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:45 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:47 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:47 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:47 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:47 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:48 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:48 - [TEST_STEP][PASSED] - verifyElementPresent(findTestObject("Object Repository/Page_Login/div_ErrorMessage"), TIMEOUT): Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T16:37:48 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login/div_ErrorMessage' is present
+
+25-08-2026T16:37:48 - [TEST_STEP][PASSED] - verifyTextPresent("Email hoặc mật khẩu không chính xác", false): Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T16:37:48 - [MESSAGE][PASSED] - Text 'Email hoặc mật khẩu không chính xác' is present on page 
+
+25-08-2026T16:37:48 - [TEST_STEP][PASSED] - comment(">>> CASE C: Bỏ trống email"): >>> CASE C: Bỏ trống email
+
+25-08-2026T16:37:48 - [MESSAGE][INFO] - >>> CASE C: Bỏ trống email
+
+25-08-2026T16:37:48 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:49 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:49 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:49 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:49 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Page_Login/input_Email")): Text of object 'Object Repository/Page_Login/input_Email' is cleared
+
+25-08-2026T16:37:49 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login/input_Email' is cleared
+
+25-08-2026T16:37:49 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:50 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:50 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:50 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:51 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:51 - [TEST_STEP][PASSED] - comment(">>> CASE D: Bỏ trống mật khẩu"): >>> CASE D: Bỏ trống mật khẩu
+
+25-08-2026T16:37:51 - [MESSAGE][INFO] - >>> CASE D: Bỏ trống mật khẩu
+
+25-08-2026T16:37:51 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:51 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:51 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:51 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:52 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:52 - [TEST_STEP][PASSED] - clearText(findTestObject("Object Repository/Page_Login/input_Password")): Text of object 'Object Repository/Page_Login/input_Password' is cleared
+
+25-08-2026T16:37:52 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login/input_Password' is cleared
+
+25-08-2026T16:37:52 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:53 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:53 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:53 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:53 - [TEST_STEP][PASSED] - comment(">>> CASE E: Email sai format"): >>> CASE E: Email sai format
+
+25-08-2026T16:37:53 - [MESSAGE][INFO] - >>> CASE E: Email sai format
+
+25-08-2026T16:37:53 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:54 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:54 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:54 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), "khong-phai-email"): Text 'khong-phai-email' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:54 - [MESSAGE][PASSED] - Text 'khong-phai-email' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), "password123"): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:55 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:37:55 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:55 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:37:55 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:56 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:37:56 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T16:37:56 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Auth/TC05_DangXuat" time="10.383" classname="Test Cases/Auth/TC05_DangXuat" status="PASSED" tag="auth,logout,functional,high">
+         <system-out><![CDATA[25-08-2026T16:37:56 - [TEST_CASE][PASSED] - Test Cases/Auth/TC05_DangXuat: Test Cases/Auth/TC05_DangXuat
+
+25-08-2026T16:37:56 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+25-08-2026T16:37:56 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+25-08-2026T16:37:56 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+25-08-2026T16:37:57 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+25-08-2026T16:37:57 - [TEST_STEP][PASSED] - navigateToUrl(LOGIN_URL): Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:59 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/login' successfully
+
+25-08-2026T16:37:59 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:37:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:37:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Email"), TEST_EMAIL): Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:59 - [MESSAGE][PASSED] - Text 'test@flashsale.com' is set on object 'Object Repository/Page_Login/input_Email'
+
+25-08-2026T16:37:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login/input_Password"), TEST_PASSWORD): Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:38:00 - [MESSAGE][PASSED] - Text 'password123' is set on object 'Object Repository/Page_Login/input_Password'
+
+25-08-2026T16:38:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login/btn_DangNhap")): Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:38:02 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login/btn_DangNhap' is clicked on
+
+25-08-2026T16:38:02 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:38:02 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:38:02 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng xuất", false): Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:38:03 - [MESSAGE][PASSED] - Text 'Đăng xuất' is present on page 
+
+25-08-2026T16:38:03 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_FlashSale/btn_DangXuat")): Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:38:03 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_FlashSale/btn_DangXuat' is clicked on
+
+25-08-2026T16:38:03 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:38:04 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:38:04 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:38:05 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:38:05 - [TEST_STEP][PASSED] - verifyTextPresent("Bạn đã đăng xuất", false): Text 'Bạn đã đăng xuất' is present on page 
+
+25-08-2026T16:38:05 - [MESSAGE][PASSED] - Text 'Bạn đã đăng xuất' is present on page 
+
+25-08-2026T16:38:05 - [TEST_STEP][PASSED] - navigateToUrl(FLASH_SALE_URL): Navigate to 'http://localhost:8000/flash-sale' successfully
+
+25-08-2026T16:38:06 - [MESSAGE][PASSED] - Navigate to 'http://localhost:8000/flash-sale' successfully
+
+25-08-2026T16:38:06 - [TEST_STEP][PASSED] - waitForPageLoad(TIMEOUT): Wait for page load successfully
+
+25-08-2026T16:38:06 - [MESSAGE][PASSED] - Wait for page load successfully
+
+25-08-2026T16:38:06 - [TEST_STEP][PASSED] - verifyTextPresent("Đăng nhập", false): Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:38:06 - [MESSAGE][PASSED] - Text 'Đăng nhập' is present on page 
+
+25-08-2026T16:38:06 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+25-08-2026T16:38:06 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[25-08-2026T16:36:01 - [TEST_SUITE][PASSED] - TS_Auth_DangKy_DangNhap: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
